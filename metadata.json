@@ -1,0 +1,6 @@
+{
+  "name": "CodeMaster",
+  "description": "Premium modern Login & Welcome Screen for CodeMaster, an advanced coding, website development, and AI learning platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
